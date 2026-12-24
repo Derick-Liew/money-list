@@ -1,0 +1,6 @@
+# personal money data stays on this PC
+data.json
+data.json.tmp
+*.csv
+.env
+__pycache__/
